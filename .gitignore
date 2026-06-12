@@ -1,0 +1,123 @@
+# Environment variables
+.env
+.env.local
+.env.development
+.env.production
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.venv/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+logs/*.log
+*.log
+log/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+data/database/
+data/
+
+# API Keys and credentials
+credentials.json
+secrets/
+keys/
+*.pem
+*.key
+
+# User data
+data/user_data/
+data/conversations/
+data/memory/
+data/cache/
+
+# Selenium drivers
+drivers/
+
+# Audio files
+*.wav
+*.mp3
+*.ogg
+temp_audio/
+
+# Screenshots and images
+screenshots/
+temp_images/
+
+# Backup files
+*.bak
+*.backup
+backups/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# pyenv
+.python-version
+
+# Celery
+celerybeat-schedule
+celerybeat.pid
+
+# SageMath parsed files
+*.sage.py
+
+# Scraped data
+scraped_data/
+crawled_data/
+
+# ML Models
+models/
+*.pkl
+*.joblib
+*.h5
+
+# Temporary files
+tmp/
+temp/
+*.tmp

@@ -1,0 +1,99 @@
+assistant:
+  name: "Jarvis"
+  personality: "helpful_sarcastic"
+  voice_enabled: true
+  learning_enabled: true
+  memory_enabled: true
+  
+ai_models:
+  primary: "gpt-4"
+  fallback: "gpt-3.5-turbo"
+  local_model: null
+  temperature: 0.7
+  max_tokens: 2000
+
+personality:
+  traits:
+    - helpful
+    - sarcastic
+    - humorous
+    - supportive
+    - intelligent
+    - proactive
+  response_styles:
+    casual: 0.3
+    professional: 0.4
+    sarcastic: 0.2
+    supportive: 0.1
+  humor_level: 0.7
+  sarcasm_level: 0.5
+
+scheduling:
+  check_interval: 60  # seconds
+  reminder_advance: [5, 15, 30]  # minutes before event
+  auto_reschedule: false
+  calendar_sync: true
+  
+web_scraping:
+  enabled: true
+  rate_limit: 1  # requests per second
+  timeout: 30
+  retry_attempts: 3
+  user_agents_rotation: true
+  proxy_enabled: false
+  
+internet_access:
+  news_sources:
+    - "https://newsapi.org/v2/top-headlines"
+    - "https://feeds.bbci.co.uk/news/rss.xml"
+    - "https://rss.cnn.com/rss/edition.rss"
+  social_monitoring: true
+  real_time_updates: true
+  fact_checking: true
+  
+security:
+  encryption_enabled: true
+  secure_storage: true
+  api_key_rotation: false
+  access_control: true
+  audit_logging: true
+  
+services:
+  email:
+    enabled: true
+    auto_reply: false
+    smart_filtering: true
+  
+  booking:
+    enabled: true
+    auto_book: false  # requires confirmation
+    price_monitoring: true
+    
+  study_helper:
+    enabled: true
+    research_mode: true
+    citation_required: true
+    academic_sources: true
+
+logging:
+  level: "INFO"
+  file_rotation: true
+  max_file_size: "10MB"
+  backup_count: 5
+  console_output: true
+  
+database:
+  type: "sqlite"
+  backup_enabled: true
+  backup_interval: 24  # hours
+  cleanup_old_data: true
+  retention_days: 365
+
+features:
+  voice_recognition: true
+  text_to_speech: true
+  image_analysis: true
+  document_parsing: true
+  code_assistance: true
+  learning_mode: true
+  self_improvement: true
